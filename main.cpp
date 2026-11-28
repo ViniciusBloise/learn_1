@@ -1,5 +1,10 @@
 #include <iostream>
 
-int main(int, char**){
-    std::cout << "Hello, from FDApp!\n";
+int main() {
+    try {
+        std::cout << "Hello, from FDApp!\n";
+    } catch (...) {
+        return 1;
+    }
+    return 0;
 }
